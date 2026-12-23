@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musaaedco.github.io/service-ac-repair-msaad/sitemap.xml
