@@ -1,0 +1,37 @@
+{
+  "topic": "خدمة صيانة المكيفات من مساعد",
+  "slug": "service-ac-repair-msaad",
+  "topics": [
+    "ac-maintenance",
+    "riyadh",
+    "chimney-cleaning",
+    "uae",
+    "dubai",
+    "github-pages",
+    "static-site",
+    "home-maintenance",
+    "kitchen-design",
+    "rtl",
+    "saudi-arabia",
+    "pest-control",
+    "plumbing",
+    "maintenance-checklist",
+    "arabic"
+  ],
+  "sections": [
+    "خدمة صيانة المكيفات من مساعد",
+    "تقييم الأداء والمعايير الفنية لنظام التكييف",
+    "مقارنة بين أنواع الصيانة ومتطلبات الأداء",
+    "خطوات الفحص والتشخيص الاحترافي",
+    "التحديات المناخية والأخطاء الشائعة في الصيانة",
+    "الأسئلة المتكررة حول صيانة المكيفات",
+    "ما هي العلامات التي تشير إلى ضرورة طلب خدمة صيانة المكيفات من مساعد؟",
+    "لماذا يفضل إجراء الصيانة قبل حلول فصل الصيف؟"
+  ],
+  "referenceUrl": "https://musaaed.com/sa/ac-maintenance/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
